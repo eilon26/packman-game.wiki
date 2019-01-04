@@ -31,21 +31,33 @@ this algorithm  is not like the other. it responsible for the starting point of
 for this "mainJpanel" use "starting_point" class. this class has the static method "find" that by " fruit_group_layer" class take the groups of the fruits that not related to a packman find the 2 groups with the longest distance between tham( the distance calculate by "advence_dijkstra" class) and choose to start from a random fruit of the bigger group.
 
 # **How to play the game:**
+**game rules:**
+the game purpose is to finnish all the fruit.
+during  the movement of the player <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/23fff9716f77501da1972b373a496ad8-full.png" border="0"/></a> he is not allow to touch the boxes. every touching he will loose 1 point.
+during  the movement of the player the ghosts <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/73326a9bdc654548db8871f40a22a9b6-full.png" border="0"/></a> will try to reach him. if they will touch him he will loose 20 points and then for 3 second another touching like this will do nothing.
+during  the game the packmans <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/7cf0ba5016c5b1917f7eea01fb3607f6-full.png" border="0"/></a> are also moving and trying to eat fruits. they can go through boxes
+
 press on "file" then press "load" to choose a csv file to load the game from, and press "open".
 <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/d1171e8a2b256302799db9ffb366d75e-full.png" border="0"/></a>
 
 **for the manual game:**
 pess "start" then press "start manual" 
+
 <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/bcad857c9e1f171038e5abb367ef4ef8-full.png" border="0"/></a>
+
 press on the screen (somewhere without boxes) to choose your starting point
+
 <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/0658b1006d5b480ba01d1c1cbfea89a9-full.png" border="0"/></a>
+
 then the player start move up, in order to change his dirction press again somewhere on the screen
 the player will change his dirction to the direction of the pressing, he will continue until 
 the next pressing or until end of the game
 
 **for the auto game: **
 pess "start" then press "start auto"
+
 <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/367ee8dad9d1976b1b73770bffe7454d-full.png" border="0"/></a>
+
 the game will run auto until end of the game.
 
 
