@@ -54,7 +54,7 @@ Then the player start move up, in order to change his dirction press again somew
 the player will change his dirction to the direction of the pressing, he will continue until 
 the next pressing or until end of the game.
 
-**For the auto game: **
+**For the auto game:**
 Press "start" then press "start auto"
 
 <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/367ee8dad9d1976b1b73770bffe7454d-full.png" border="0"/></a>
