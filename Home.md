@@ -32,7 +32,7 @@ for this "mainJpanel" use "starting_point" class. this class has the static meth
 
 # **How to play the game:**
 **game rules:**
-the game purpose is to finnish all the fruit.
+the game purpose is to finnish all the fruits <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/23f23352058a84a35bf63116fd51df97-full.png" border="0"/></a>.
 during  the movement of the player <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/23fff9716f77501da1972b373a496ad8-full.png" border="0"/></a> he is not allow to touch the boxes. every touching he will loose 1 point.
 during  the movement of the player the ghosts <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/73326a9bdc654548db8871f40a22a9b6-full.png" border="0"/></a> will try to reach him. if they will touch him he will loose 20 points and then for 3 second another touching like this will do nothing.
 during  the game the packmans <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/7cf0ba5016c5b1917f7eea01fb3607f6-full.png" border="0"/></a> are also moving and trying to eat fruits. they can go through boxes
