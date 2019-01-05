@@ -29,7 +29,7 @@ For this "mainJpanel" uses  "deal_with_ghost" class.
 
 **The fifth one:**
 This algorithm is not like the others above. It is responsible of the starting point of the player.
-For this "mainJpanel" uses "starting_point" class. This class has the static method "find" that by "fruit_group_layer" class takes the groups of the fruits that are not related to a packman, finding the 2 groups with the longest distance between them(the distance calculate by "advence_dijkstra" class) and chooses to start from a random fruit of the bigger group.
+For this "mainJpanel" uses "starting_point" class. This class has the static method "find" that by "fruit_group_layer" class takes the groups of the fruits that are not related to a packman, finding the 2 groups with the longest distance between them(the distance calculate by "advence_dijkstra" class) and chooses to start from one of the 2 farest fruits inside the bigger group.
 
 # **How to play the game:**
 **Game rules:**
@@ -38,6 +38,7 @@ during  the movement of the player <a href="https://imggmi.com" target="_blank"
 during  the movement of the player the ghosts <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/73326a9bdc654548db8871f40a22a9b6-full.png" border="0"/></a> will try to reach him. if they will touch him he will loose 20 points and then for 3 second another touching like this will do nothing.
 During  the game the packmans <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/7cf0ba5016c5b1917f7eea01fb3607f6-full.png" border="0"/></a> are also moving and trying to eat fruits. They can go through boxes
 
+**Loading the game:**
 Press on "file" then press "load" to choose a csv file to load the game from, and press "open".
 <a href="https://imggmi.com" target="_blank"><img src="https://cdn1.imggmi.com/uploads/2019/1/4/d1171e8a2b256302799db9ffb366d75e-full.png" border="0"/></a>
 
@@ -61,5 +62,5 @@ Press "start" then press "start auto"
 
 The game will run auto until end of the game.
 
-
-
+**clear the screen:**
+Press "clear screen" then press "clear".
